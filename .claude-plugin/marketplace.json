@@ -1,0 +1,22 @@
+{
+  "name": "mashgin-kb-conversion",
+  "owner": {
+    "name": "Mashgin KB Migration Team",
+    "email": "gage.pierce@mashgin.com",
+    "url": "https://github.com/gagepierce-mashgin"
+  },
+  "metadata": {
+    "description": "Internal Mashgin plugins for migrating and standardizing the ServiceNow → HelpKit (Notion) knowledge base.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "mashgin-kb-migration",
+      "source": "./plugins/mashgin-kb-migration",
+      "description": "Skills for converting ServiceNow KB articles to HelpKit Notion pages, reviewing HelpKit articles against the standard checklist, and standardizing Notion doc formatting.",
+      "version": "1.0.0",
+      "category": "documentation",
+      "tags": ["knowledge-base", "notion", "helpkit", "servicenow", "documentation", "mashgin"]
+    }
+  ]
+}
